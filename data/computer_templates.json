@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Haber Kurgu",
+        "brand": "Casper",
+        "model": "Tower Case",
+        "cpu": "Intel i7-10700",
+        "ram": "32 GB",
+        "disk": "1 TB Sata SSD",
+        "os": "Windows 10 Pro 21H2"
+    },
+    {
+        "name": "Haber Editör",
+        "brand": "Casper, Hp",
+        "model": "?",
+        "cpu": "Intel i7-870 / i7-2600",
+        "ram": "4/8 GB",
+        "disk": "512 GB SSD",
+        "os": "Windows 10 Pro 21H2"
+    },
+    {
+        "name": "Haber Editör 2",
+        "brand": "HP",
+        "model": "Pro Mini 260 G9 Desktop",
+        "cpu": "Intel i5-1235U",
+        "ram": "16 GB",
+        "disk": "512 GB NVME SSD",
+        "os": "Windows 11 Pro 25H2"
+    }
+
+]
